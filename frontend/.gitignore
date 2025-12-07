@@ -1,0 +1,27 @@
+# Node dependencies
+node_modules/
+
+# Vite build output
+dist/
+*.tsbuildinfo
+
+# Env files
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Logs
+*.log
+
+# Temp
+.temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
